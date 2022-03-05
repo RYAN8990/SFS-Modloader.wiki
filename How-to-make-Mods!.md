@@ -1,4 +1,3 @@
-# How to Make Mods!
 ## Pre-requisites
 * A mod idea
 * Knowledge of C# programming
