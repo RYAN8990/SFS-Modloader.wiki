@@ -10,7 +10,7 @@
 ## Make the Mod!
 1. _Unzip_ the Template Mod Files and _Open_ them in Visual Studio 2022
 2. _Unzip_ the SFS Source Code Files and _Open_ them in Visual Studio 2022
-3. Using the SFS Source Code as reference, _code_ your mod using the Template as a guide
+3. Using the SFS Source Code as reference, _code_ your mod using the Template as a guide. If you're having trouble: look at other mods and see how they are coded (check them out [here](https://jmnet.one/sfs/forum/index.php?forums/authorised-game-mods.101/))
 4. _Build_ the mod (Ctrl + B) and go to the location where the files built to (The output window will tell ya)
 5. _Re-name_ the Template.dll file to the name of your mod and put it into the MODS folder in the Spaceflight Simulator Files (find out how [here](https://github.com/RYAN8990/SFS-Modloader))
 6. Start the game, and hope you coded it right!
